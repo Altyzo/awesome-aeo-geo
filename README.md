@@ -117,7 +117,6 @@ Data for training, evaluating, and benchmarking AEO/GEO systems.
 - [GEO-Bench](https://huggingface.co/datasets/GEO-optim/geo-bench) - 10,000 queries across nine domains with relevant web sources. The standard benchmark for generative engine visibility.
 - [GEO Leaderboard](https://huggingface.co/spaces/GEO-optim/geo-bench) - Live Hugging Face leaderboard for GEO-Bench performance.
 - [AI Crawler Access Study (Oct 2026)](https://seoaeogeo.app/blogs/ai-crawler-access-study-2026) - Requests sent with three AI search crawlers' user agents from one connection, not the vendors' IP ranges, plus per-domain robots.txt verdicts for 31 crawlers across the Tranco top 5,000; per-domain CSV under CC BY 4.0.
-- [AEO Spotlight citation datasets](https://aeospotlight.com/data/) - Row-level JSON extracts of the sources AI engines cited in monitored answers (up to 17,223 citations across 7 engines), each with method and limits.
 - [Do the Sites AI Cites Block AI Crawlers? (Nov 2026)](https://aeospotlight.com/research/ai-crawlers-robots-txt-cited-sites-2026/) - robots.txt verdicts for the 100 hosts most cited in AEO Spotlight's monitoring data: 92 of 98 readable sites allow all five AI search crawlers.
 
 ## Standards & Specifications
