@@ -57,6 +57,7 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Elmo](https://github.com/elmohq/elmo) - Open-source Profound alternative that tracks how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention and cite a brand, available self-hosted or as a managed cloud service.
 - [Bing Copilot API](https://apify.com/johnvc/bing-copilot-api) - Returns Bing Copilot answers for a query as JSON, with cited sources and brand mentions.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Returns the Google AI Overview for a query as JSON, with the answer text and the sources it cites.
+- [ModelFold GEO](https://geo.modelfold.ai/) - Shows which brands AI answers recommend for unbranded buying questions and which pages the answers cite.
 
 ## AEO/GEO Audit Tools
 
