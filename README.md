@@ -58,6 +58,7 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Bing Copilot API](https://apify.com/johnvc/bing-copilot-api) - Returns Bing Copilot answers for a query as JSON, with cited sources and brand mentions.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Returns the Google AI Overview for a query as JSON, with the answer text and the sources it cites.
 - [Naver AI Overview API](https://apify.com/johnvc/naver-ai-overview-api) - Returns the Naver AI Overview for a Korean query as JSON, with the answer text and the sources it cites.
+- [Citemark](https://citemark.io) - Checks whether ChatGPT and Claude recommend a product, which rivals they name instead and which pages they cite, with who runs each cited page. Free check without sign-up.
 
 ## AEO/GEO Audit Tools
 
