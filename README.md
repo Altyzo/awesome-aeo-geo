@@ -65,6 +65,7 @@ Tools that check whether your site is readable, crawlable, and citable by AI eng
 
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source AEO/GEO audit toolkit. Available as GitHub Action and PyPI package. Audits ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews citation readiness.
 - [LogNorm](https://lognorm.com) - Crawls a site for SEO and GEO issues, ranks them into a backlog, and hands them to AI agents (Claude Code, Codex, Cursor) over a hosted MCP server; tracks ChatGPT, Gemini and Google AI Overviews answers.
+- [Agents Ready](https://agentsready.dev) - Checks whether AI agents and answer-engine crawlers can read a site, with a score out of 100, the blocked bots and a fix prompt. Has an API and a hosted MCP server.
 
 ## Schema & Structured Data
 
