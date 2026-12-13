@@ -113,6 +113,8 @@ Analyses, studies, and playbooks that define the AEO/GEO category.
 - [AI Overviews Reduce Clicks](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/) - Ahrefs. Analysis of 300,000 keywords comparing Dec 2023 to Dec 2025. CTR for top-ranking page drops 58% on AI Overview keywords.
 - [Google AI Overviews Drive Drop in Organic & Paid CTR](https://www.searchengineland.com/google-ai-overviews-drive-drop-organic-paid-ctr-464212/) - Search Engine Land, citing Seer Interactive. 25.1M impressions across 42 orgs. Organic CTR fell 61%.
 
+- [Three weeks of logged-out ChatGPT citation checks](https://www.nolyn.ai/guides/how-to-show-up-in-chatgpt) - Nolyn reports which of its pages were cited in 150+ logged-out checks, with dates, sample sizes and limitations.
+
 ## Datasets & Benchmarks
 
 Data for training, evaluating, and benchmarking AEO/GEO systems.
