@@ -58,6 +58,7 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Bing Copilot API](https://apify.com/johnvc/bing-copilot-api) - Returns Bing Copilot answers for a query as JSON, with cited sources and brand mentions.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Returns the Google AI Overview for a query as JSON, with the answer text and the sources it cites.
 - [Naver AI Overview API](https://apify.com/johnvc/naver-ai-overview-api) - Returns the Naver AI Overview for a Korean query as JSON, with the answer text and the sources it cites.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-altyzo&utm_medium=github&utm_campaign=staila) - Free. Asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead.
 
 ## AEO/GEO Audit Tools
 
@@ -89,6 +90,7 @@ The emerging standard for telling AI crawlers what they can and cannot access.
 - [llms.txt Guide (Altyzo)](https://altyzo.com/blog/llms-txt-guide) - Practical guide to implementing llms.txt for AI crawler access control. *(Our own.)*
 - [AI Crawler Checker](https://aeospotlight.com/tools/ai-crawler-checker/) - Free. Reads a site's robots.txt under RFC 9309 and shows which AI search, user-triggered and training crawlers it allows, with the line to change for a blocked one.
 - [llms.txt Generator](https://aeospotlight.com/tools/llms-txt-generator/) - Free. Drafts an llms.txt in the llmstxt.org format from a site's sitemap and page titles and descriptions.
+- [AI Crawler Checker (Staila)](https://staila.app/ai-crawler-checker?utm_source=github-altyzo&utm_medium=github&utm_campaign=staila) - Free. Checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot.
 
 ## Open Source Building Blocks
 
