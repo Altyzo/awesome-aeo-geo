@@ -59,6 +59,7 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Returns the Google AI Overview for a query as JSON, with the answer text and the sources it cites.
 - [Naver AI Overview API](https://apify.com/johnvc/naver-ai-overview-api) - Returns the Naver AI Overview for a Korean query as JSON, with the answer text and the sources it cites.
 - [Cytd](https://www.cytd.ai) - AI visibility monitoring across ChatGPT, Gemini, Perplexity and Copilot, plus a managed service that implements the fixes.
+- [LLMMonitor](https://llmmonitor.io) - Tracks brand mentions, citations and sentiment across ChatGPT, Claude, Gemini, Google AI Mode and Microsoft Copilot.
 
 ## AEO/GEO Audit Tools
 
@@ -66,6 +67,7 @@ Tools that check whether your site is readable, crawlable, and citable by AI eng
 
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source AEO/GEO audit toolkit. Available as GitHub Action and PyPI package. Audits ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews citation readiness.
 - [LogNorm](https://lognorm.com) - Crawls a site for SEO and GEO issues, ranks them into a backlog, and hands them to AI agents (Claude Code, Codex, Cursor) over a hosted MCP server; tracks ChatGPT, Gemini and Google AI Overviews answers.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Open-source MCP server that runs site crawling, AI-readiness and AI-visibility checks across ChatGPT, Claude and Perplexity, plus Google Search Console, GA4, Bing Webmaster and IndexNow. MIT.
 
 ## Schema & Structured Data
 
