@@ -58,7 +58,10 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Bing Copilot API](https://apify.com/johnvc/bing-copilot-api) - Returns Bing Copilot answers for a query as JSON, with cited sources and brand mentions.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) - Returns the Google AI Overview for a query as JSON, with the answer text and the sources it cites.
 - [Naver AI Overview API](https://apify.com/johnvc/naver-ai-overview-api) - Returns the Naver AI Overview for a Korean query as JSON, with the answer text and the sources it cites.
-- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-altyzo&utm_medium=github&utm_campaign=staila) - Free. Asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead.
+- [Canonry](https://github.com/Canonry/canonry) - Self-hosted, MIT-licensed AI mention and citation tracking with a CLI and MCP server.
+- [Cytd](https://www.cytd.ai) - AI visibility monitoring across ChatGPT, Gemini, Perplexity and Copilot, plus a managed service that implements the fixes.
+- [LLMMonitor](https://llmmonitor.io) - Tracks brand mentions, citations and sentiment across ChatGPT, Claude, Gemini, Google AI Mode and Microsoft Copilot.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Free. Asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead.
 
 ## AEO/GEO Audit Tools
 
@@ -66,6 +69,7 @@ Tools that check whether your site is readable, crawlable, and citable by AI eng
 
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source AEO/GEO audit toolkit. Available as GitHub Action and PyPI package. Audits ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews citation readiness.
 - [LogNorm](https://lognorm.com) - Crawls a site for SEO and GEO issues, ranks them into a backlog, and hands them to AI agents (Claude Code, Codex, Cursor) over a hosted MCP server; tracks ChatGPT, Gemini and Google AI Overviews answers.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Open-source MCP server that runs site crawling, AI-readiness and AI-visibility checks across ChatGPT, Claude and Perplexity, plus Google Search Console, GA4, Bing Webmaster and IndexNow. MIT.
 
 ## Schema & Structured Data
 
@@ -90,7 +94,6 @@ The emerging standard for telling AI crawlers what they can and cannot access.
 - [llms.txt Guide (Altyzo)](https://altyzo.com/blog/llms-txt-guide) - Practical guide to implementing llms.txt for AI crawler access control. *(Our own.)*
 - [AI Crawler Checker](https://aeospotlight.com/tools/ai-crawler-checker/) - Free. Reads a site's robots.txt under RFC 9309 and shows which AI search, user-triggered and training crawlers it allows, with the line to change for a blocked one.
 - [llms.txt Generator](https://aeospotlight.com/tools/llms-txt-generator/) - Free. Drafts an llms.txt in the llmstxt.org format from a site's sitemap and page titles and descriptions.
-- [AI Crawler Checker (Staila)](https://staila.app/ai-crawler-checker?utm_source=github-altyzo&utm_medium=github&utm_campaign=staila) - Free. Checks whether robots.txt, a firewall or a noindex tag blocks GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or CCBot.
 
 ## Open Source Building Blocks
 
