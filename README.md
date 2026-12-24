@@ -61,6 +61,7 @@ Tools that monitor where your brand appears in AI-generated answers across ChatG
 - [Canonry](https://github.com/Canonry/canonry) - Self-hosted, MIT-licensed AI mention and citation tracking with a CLI and MCP server.
 - [Cytd](https://www.cytd.ai) - AI visibility monitoring across ChatGPT, Gemini, Perplexity and Copilot, plus a managed service that implements the fixes.
 - [LLMMonitor](https://llmmonitor.io) - Tracks brand mentions, citations and sentiment across ChatGPT, Claude, Gemini, Google AI Mode and Microsoft Copilot.
+- [Am I the Answer](https://amitheanswer.com) - AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 
 ## AEO/GEO Audit Tools
 
