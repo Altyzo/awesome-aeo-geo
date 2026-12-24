@@ -69,6 +69,7 @@ Tools that check whether your site is readable, crawlable, and citable by AI eng
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source AEO/GEO audit toolkit. Available as GitHub Action and PyPI package. Audits ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews citation readiness.
 - [LogNorm](https://lognorm.com) - Crawls a site for SEO and GEO issues, ranks them into a backlog, and hands them to AI agents (Claude Code, Codex, Cursor) over a hosted MCP server; tracks ChatGPT, Gemini and Google AI Overviews answers.
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Open-source MCP server that runs site crawling, AI-readiness and AI-visibility checks across ChatGPT, Claude and Perplexity, plus Google Search Console, GA4, Bing Webmaster and IndexNow. MIT.
+- [get-mcp-found](https://github.com/ChrisWu132/get-mcp-found) - Open-source CLI and agent skill that tests whether Claude Code and Codex find, pick and call an MCP server, and checks its tools against the Claude and ChatGPT directory rules. MIT.
 
 ## Schema & Structured Data
 
