@@ -106,6 +106,7 @@ General-purpose open source tools that power AEO/GEO workflows.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Test prompts across multiple LLMs and compare AI-generated responses.
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation framework for AI-generated answers, relevance, and citation quality.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Crawl websites and convert content into LLM-friendly formats. Open source with hosted API.
+- [Pipeyield skills](https://github.com/Pipeyield/pipeyield-review) - Open-source SEO skills, and one that checks if a site lets AI crawlers in and how often AI answers name it.
 
 ## Guides & Reports
 
