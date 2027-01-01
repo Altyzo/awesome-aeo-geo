@@ -127,6 +127,7 @@ Data for training, evaluating, and benchmarking AEO/GEO systems.
 - [GEO Leaderboard](https://huggingface.co/spaces/GEO-optim/geo-bench) - Live Hugging Face leaderboard for GEO-Bench performance.
 - [AI Crawler Access Study (Oct 2026)](https://seoaeogeo.app/blogs/ai-crawler-access-study-2026) - Requests sent with three AI search crawlers' user agents from one connection, not the vendors' IP ranges, plus per-domain robots.txt verdicts for 31 crawlers across the Tranco top 5,000; per-domain CSV under CC BY 4.0.
 - [Do the Sites AI Cites Block AI Crawlers? (Nov 2026)](https://aeospotlight.com/research/ai-crawlers-robots-txt-cited-sites-2026/) - robots.txt verdicts for the 100 hosts most cited in AEO Spotlight's monitoring data: 92 of 98 readable sites allow all five AI search crawlers.
+- [ChatGPT Answers About Local Businesses](https://tokino.ai/study/classroom) - CC BY 4.0 CSV of 1,898 ChatGPT local-business answer-count rows and 12 columns for exploring prompt wording, answer length, links and review mentions.
 
 ## Standards & Specifications
 
