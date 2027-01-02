@@ -95,6 +95,7 @@ The emerging standard for telling AI crawlers what they can and cannot access.
 - [llms.txt Guide (Altyzo)](https://altyzo.com/blog/llms-txt-guide) - Practical guide to implementing llms.txt for AI crawler access control. *(Our own.)*
 - [AI Crawler Checker](https://aeospotlight.com/tools/ai-crawler-checker/) - Free. Reads a site's robots.txt under RFC 9309 and shows which AI search, user-triggered and training crawlers it allows, with the line to change for a blocked one.
 - [llms.txt Generator](https://aeospotlight.com/tools/llms-txt-generator/) - Free. Drafts an llms.txt in the llmstxt.org format from a site's sitemap and page titles and descriptions.
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) - Open-source (MIT) zero-dependency Python CLI and composite GitHub Action validating `/llms.txt` (including HTML soft-404 traps), RFC 9309 AI crawler rules in `/robots.txt`, and non-JS homepage `<h1>`, CSR shell heuristics, and commercial JSON-LD.
 
 ## Open Source Building Blocks
 
